@@ -1,121 +1,246 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Gallery | Rishu's Portfolio</title>
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <header>
-        <h1>Rishu's Portfolio</h1>
-        <h2>Gallery</h2>
-        <p>A Visual Journey of My Learning and Achievements</p>
+      <h1>Rishu's Portfolio</h1>
+      <h2>Gallery</h2>
+      <p>A Visual Journey of My Learning and Achievements</p>
     </header>
-    
+
     <nav>
-        <a href="index.html" >Home</a>
-        <a href="about.html" >About</a>
-        <a href="skills.html">Skills</a>
-        <a href="projects.html">Projects</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="media.html">Media</a>
-        <a href="contact.html">Contact</a>
-        <a href="registration.html">registration</a>
-        <a href="login.html">Login</a>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="media.html">Media</a>
+      <a href="contact.html">Contact</a>
+      <a href="registration.html">registration</a>
+      <a href="login.html">Login</a>
     </nav>
-    <hr>
+    <hr />
 
     <main>
-        <section>
-            <h2>My Gallery</h2>
-            <p>Welcome to my gallery. Here you can explore important moments from my learning journey, academic life, personal projects, and achievements. Every image represents a milestone in my growth as a software developer.</p>
-        </section>
-        <section>
-            <h2>Profile Picture</h2>
-            <img src="./images/profile_pic.png" alt="Profile Picture" width="400">
-            <h3>This is my professional profile picture.</h3>
-        </section>
-        <section>
-            <h2>My University</h2>
-            <img src="./images/CU_logo.png" alt="CU Logo" width="400">
-            <h3>Bachelor of Engineering in Computer Science and Engineering at Chandigarh University.</h3>
-        </section>
+      <section class="gallery">
+        <h2>My Gallery</h2>
+        <p>
+          Welcome to my gallery. Here you can explore important moments from my
+          learning journey, academic life, personal projects, and achievements.
+          Every image represents a milestone in my growth as a software
+          developer.
+        </p>
+      </section>
+      <section class="my-gallery">
+        
+        <div class="gallery-container">
+            
+          <div class="gallery-card">
+            <h3>Profile Picture</h3>
+            <img
+              src="./images/profile_pic.png"
+              alt="Profile Picture"
+              width="400"
+            />
+            <p>This is my professional profile picture.</p>
+          </div>
+          
+          <div class="gallery-card">
+            <h3>My University</h3>
+            <img src="./images/CU_logo.png" alt="CU Logo" width="400" />
+            <p>
+              Bachelor of Engineering in Computer Science and Engineering at
+              Chandigarh University.
+            </p>
+          </div>
+        </div>
+      </section>
 
-        <section>
-            <h2>Project Showcase</h2>
-            <img src="./images/expense_tracker.png" alt="Customer Management Project" width="400">
+      <section class="project-showcase">
+        <h3>Project Showcase</h3>
+        <div class="project-showcase-container">
+          <div class="project-showcase-card">
+            <img
+              src="./images/expense_tracker.png"
+              alt="Customer Management Project"
+              width="400"
+            />
             <h3>Expense Tracker</h3>
-            <p>This is my Expense Tracker project where you can analyse category-wise total expenses.</p>
+            <p>
+              This is my Expense Tracker project where you can analyse
+              category-wise total expenses.
+            </p>
+          </div>
 
-            <img src="./images/Customer_management.png" alt="Customer management Project" width="400" >
+          <div class="project-showcase-card">
+            <img
+              src="./images/Customer_management.png"
+              alt="Customer management Project"
+              width="400"
+            />
             <h3>Customer Management System</h3>
-            <p>In this project you can manage customers , their orders ,addresses.</p>
-        </section>
+            <p>
+              In this project you can manage customers , their orders
+              ,addresses.
+            </p>
+          </div>
+        </div>
+      </section>
 
-        <section>
-            <h2>Certificates</h2>
-            <img src="./images/python_certificate.png" alt="python certificate" width="400">
+      <section class="certificates">
+        <h3>Certificates</h3>
+        <div class="certificates-container">
+          <div class="certificate-card">
+            <img
+              src="./images/python_certificate.png"
+              alt="python certificate"
+              width="400"
+            />
             <h3>Python Certificate</h3>
-            <p>In this Certification ,I learnt python from beginners to advanced level.</p>
-            <br><br>
+            <p>
+              In this Certification ,I learnt python from beginners to advanced
+              level.
+            </p>
+          
+          </div>
 
-            <img src="./images/fastapi_certificate.png" alt="FastAPI Certificate" width="400">
+          <div class="certificate-card">
+            <img
+              src="./images/fastapi_certificate.png"
+              alt="FastAPI Certificate"
+              width="400"
+            />
             <h3>FastAPI Certificate</h3>
-            <p>In this certification , I learnt about the backend using python and creating APIs.</p>
-            <br><br>
+            <p>
+              In this certification , I learnt about the backend using python
+              and creating APIs.
+            </p>
+          </div>
 
-            <img src="./images/SQL_certificate.png" alt="SQL Certificate" width="400">
+          <div class="certificate-card">
+            <img
+              src="./images/SQL_certificate.png"
+              alt="SQL Certificate"
+              width="400"
+            />
             <h3>SQL Certificate</h3>
-            <p>In this certification, I learnt how to Create, Read, Update, Delete the Databases.</p>
-            <br><br>
-        </section>
+            <p>
+              In this certification, I learnt how to Create, Read, Update,
+              Delete the Databases.
+            </p>
+           
+          </div>
+        </div>
+      </section>
 
-        <section>
-            <h2>Internship Experience</h2>
-            <img src="./images/internship_offer_letter.png" alt="Internship Offer Letter" width="400">
+      <section class="internship">
+        <h3>Internship Experience</h3>
+
+        <div class="internship-container">
+          <div class="internship-card">
+            <img
+              src="./images/internship_offer_letter.png"
+              alt="Internship Offer Letter"
+              width="400"
+            />
             <h3>Internship Offer Letter</h3>
-            <p>I got Internship offer letter from the CodeSoft for the position of Backend Developer.</p>
-            <br><br>
+            <p>
+              I got Internship offer letter from the CodeSoft for the position
+              of Backend Developer.
+            </p>
+           
+          </div>
 
-            <img src="./images/internship.png" alt="Internship Completion Certificate" width="400">
+          <div class="internship-card">
+            <img
+              src="./images/internship.png"
+              alt="Internship Completion Certificate"
+              width="400"
+            />
             <h3>Internship Completion Certificate</h3>
-            <p>After working hard for 2 months , I successfully completed the Backend Development Internship by working on Real life Projects and gaining practial Knowledge.</p>
-        </section>
+            <p>
+              After working hard for 2 months , I successfully completed the
+              Backend Development Internship by working on Real life Projects
+              and gaining practial Knowledge.
+            </p>
+          </div>
+        </div>
+      </section>
 
-        <section>
-            <h2>Achievements</h2>
-            <img src="./images/github_profile.png" alt="Github" width="400">
+      <section class="achievements">
+        <h2>Achievements</h2>
+
+        <div class="achievements-container">
+          <div class="achievement-card">
+            <img src="./images/github_profile.png" alt="Github" width="400" />
             <h3>GitHub Profile</h3>
-            <p>My GitHub profile showcasing my repositories,contributions and open-source work.</p>
-            <br>
+            <p>
+              My GitHub profile showcasing my repositories,contributions and
+              open-source work.
+            </p>
+           
+          </div>
 
-            <img src="./images/coding_profile.png" alt="Coding Profile" width="400">
+          <div class="achievement-card">
+            <img
+              src="./images/coding_profile.png"
+              alt="Coding Profile"
+              width="400"
+            />
             <h3>Coding Profile</h3>
-            <p>My Leetcode profile showing problem solving stats, ranking, badges and skills.</p>
-            <br>
+            <p>
+              My Leetcode profile showing problem solving stats, ranking, badges
+              and skills.
+            </p>
+          </div>
 
-            <img src="./images/Hackathon.png" alt="Hackathon Participate" width="400">
+          <div class="achievement-card">
+            <img
+              src="./images/Hackathon.png"
+              alt="Hackathon Participate"
+              width="400"
+            />
             <h3>Hackathon Participation</h3>
-            <p>Certificate of participation in the CodeWarriors Hackathon 2024.</p>
-            <br>
+            <p>
+              Certificate of participation in the CodeWarriors Hackathon 2024.
+            </p>
+        
+          </div>
 
-            <img src="./images/Achievements.png" alt="Achievement Award" width="400">
+          <div class="achievement-card">
+            <img
+              src="./images/Achievements.png"
+              alt="Achievement Award"
+              width="400"
+            />
             <h3>Achievement Award</h3>
-            <p>Award for consistent learning, dedication and excellence in software development.</p>
-        </section>
+            <p>
+              Award for consistent learning, dedication and excellence in
+              software development.
+            </p>
+          </div>
+        </div>
+      </section>
 
-        <section>
-            <h2>Coming Soon</h2>
-            <p>This gallery will continue to grow as I complete more projects, certifications, internships, and professional achievements.</p>
-        </section>
+      <section>
+        <h2>Coming Soon</h2>
+        <p>
+          This gallery will continue to grow as I complete more projects,
+          certifications, internships, and professional achievements.
+        </p>
+      </section>
     </main>
-    <hr>
+    <hr />
 
     <footer>
-        <p>&copy; 2026 Rishu Mittal</p>
-        <p>Designed and Developed by Rishu Mittal</p>
-        <p>All Rights Reserved</p>
+      <p>&copy; 2026 Rishu Mittal</p>
+      <p>Designed and Developed by Rishu Mittal</p>
+      <p>All Rights Reserved</p>
     </footer>
-
-</body>
+  </body>
 </html>
