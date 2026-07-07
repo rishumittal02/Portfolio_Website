@@ -48,11 +48,14 @@ button {
   border: 2px solid blue;
   border-radius: 8px;
   padding: 10px 20px;
+  transition: transform 0.3s, background-color 0.3s;
 }
 
 button:hover {
   background-color: blue;
   color: white;
+  transform: scale(1.05);
+
 }
 
 /* =========================
@@ -80,6 +83,7 @@ nav a {
   text-decoration: none;
   border: 2px solid blue;
   border-radius: 8px;
+  transition: background-color 0.3s, color 0.3s;
 }
 
 nav a:hover {
@@ -110,6 +114,11 @@ nav a:hover {
   border: 2px solid blue;
   border-radius: 10px;
   padding: 20px;
+  transition: transform 0.3s;
+}
+
+.skill-card:hover{
+  transform: translateY(-5px) scale(1.03);
 }
 
 @media (max-width:768px){
@@ -124,6 +133,7 @@ nav a:hover {
   display: flex;
   gap: 20px;
   flex-wrap: wrap;
+  
 }
 
 .project-card {
@@ -131,6 +141,11 @@ nav a:hover {
   border: 2px solid blue;
   border-radius: 10px;
   padding: 20px;
+  transition: transform 0.3s;
+}
+
+.project-card:hover{
+    transform: translateY(-5px) scale(1.03);
 }
 
 @media (max-width:768px){
@@ -152,6 +167,11 @@ nav a:hover {
   border: 2px solid blue;
   border-radius: 10px;
   padding: 20px;
+  transition: transform 0.3s;
+}
+
+.gallery-card:hover{
+  transform: translateY(-5px) scale(1.03);
 }
 @media (max-width:768px){
   .gallery-container{
@@ -170,6 +190,11 @@ nav a:hover {
   border: 2px solid blue;
   border-radius: 10px;
   padding: 20px;
+  transition: transform 0.3s;
+}
+
+.project-showcase-card:hover {
+  transform: translateY(-5px) scale(1.03);
 }
 
 @media (max-width:768px){
@@ -189,6 +214,11 @@ nav a:hover {
   border: 2px solid blue;
   border-radius: 10px;
   padding: 20px;
+  transition: transform 0.3s;
+}
+
+.certificate-card:hover {
+  transform: translateY(-5px) scale(1.03);
 }
 
 @media (max-width:768px){
@@ -207,6 +237,11 @@ nav a:hover {
   border: 2px solid blue;
   border-radius: 10px;
   padding: 20px;
+  transition: transform 0.3s;
+}
+
+.internship-card:hover {
+  transform: translateY(-5px) scale(1.03);
 }
 
 @media (max-width:768px){
@@ -225,7 +260,13 @@ nav a:hover {
   border: 2px solid blue;
   border-radius: 10px;
   padding: 20px;
+  transition: transform 0.3s;
 }
+
+.achievement-card:hover {
+  transform: translateY(-5px) scale(1.03);
+}
+
 @media (max-width:768px){
   .achievements-container{
     flex-direction: column;
